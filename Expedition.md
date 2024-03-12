@@ -11,8 +11,15 @@ The pop-up provide various setting :
 5) [Rotation](#) switch
 6) [Standard fleet](#standard-fleet-for-expedition) switch
 
-![image](https://github.com/ogame-infinity/web-extension/assets/6142277/e6d4015d-5ec4-4e22-82fe-1ca80539c9da)
+![Expedition selector ](https://github.com/ogame-infinity/web-extension/assets/6142277/e6d4015d-5ec4-4e22-82fe-1ca80539c9da)
 
+## Advanced settings 
+[WIP]
+1) [WIP]
+2) [WIP]
+3) [WIP]
+
+![Advanced settings](https://github.com/ogame-infinity/web-extension/assets/6142277/06592405-f73b-44fb-8a37-708abdc9747c)
 
 
 ## Rotation for expedition 
