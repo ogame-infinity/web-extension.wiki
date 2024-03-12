@@ -4,7 +4,7 @@
 
 The pop-up provide various setting : 
 
-1) Combat ship selector (to use if 4 is enable)
+1) Combat ship selector (to use if `4)` is enable)
 2) Cargo ship selector (Small or Large Cargo)
 3) Add Espionage Probe switch
 4) Add Combat ship switch
