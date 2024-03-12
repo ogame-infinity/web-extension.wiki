@@ -7,8 +7,8 @@ OGame Infinity provides several global and page-specific shortcuts to enhance yo
 - arrow up/down: +/- 1
 - shift + arrow up/down: +/- 10
 - ctrl + arrow up/down: +/- 100
-- `k` -> * 1 000
-- `K`/`M` => * 1 000 000
+- `K` -> * 1 000
+- shift + `K`/`M` => * 1 000 000
 
 # Page-specific Shortcuts
 ## Fleet 1
@@ -20,7 +20,7 @@ OGame Infinity provides several global and page-specific shortcuts to enhance yo
 - `N`: no ships
 - enter: -> fleet2
 
-## Fleet2
+## Fleet 2
 
 - `E`: expedition
 - `S`: espionage
