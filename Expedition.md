@@ -21,5 +21,6 @@ The pop-up provide various setting :
 ## Standard fleet for expedition 
 
 You can use your own fleet with the paid feature "Officers - Commander".
-When the Fleet icon is enable and you've set a standard fleet as the expedition template, OGi will try to use it, or it'll fallback to the internal "best fleet" if  some of the ship required are missing.
+
+When the Fleet icon is enable and you've set a standard fleet as the expedition template, OGi will try to use it, or it'll fallback to the internal "best fleet" if  some of the required ship are missing.
 ![Standard fleet for expedition](https://github.com/ogame-infinity/web-extension/assets/6142277/481ed4d6-65c3-4304-b03e-30abda2bd78f)
