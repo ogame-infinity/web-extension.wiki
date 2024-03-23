@@ -1,8 +1,8 @@
-## Expedition introduction
+## Introduction
 
-Infinity add a quick launch button for expedition on "Fleet 1" page, allowing you with a single click or the [`e` Shortkeys](https://github.com/ogame-infinity/web-extension/wiki/Shortkeys) to set as target your current X:XXX:16 position, selecting the required ships for your settings, taking into account your bonus, class, and Life Forms.
+Infinity add a quick launch button for expedition on "Fleet 1" page, allowing you with a single click or the [`e` Shortkeys](https://github.com/ogame-infinity/web-extension/wiki/Shortkeys) to set as target your current X:XXX:16 position, selecting the required ships for your settings, taking into account your bonus, class, Life Forms, and points of the current top 1 player of your universe (may have up to 24h delay).
 
-We try by design to maximize the loot you can have with expedition, a pathfinder will always be added if available (or the best military ship to unlock them), the required amount of cargo for the big metal discovery, the minimal *fleet value* ("PE") to unlock the full loot table, and the best military ship you have to unlock the most ship type in fleet discovery.
+We try by design to maximize the loot you can have with expedition, a pathfinder will always be added if available (or the best military ship to unlock them), the required amount of cargo for the big metal discovery, the minimal *fleet value* ("PE") to unlock the full loot table, and the best military ship you have to unlock the most ship type for fleet discovery.
 
 ![image](https://github.com/ogame-infinity/web-extension/assets/6142277/03fa5f9f-df23-47e2-8944-4fa7a89bd81b)
 
@@ -24,7 +24,7 @@ The pop-up provide various setting:
 
 You can customize even further the default behaviour of OGi:
 1) Chose the default duration of your expedition (should probably be keep at 1 hour as "late" event is strongly liked on this)
-2) Targeted cargo capacity, will ask OGi to set the number of cargo as to be able to bring back a share of your biggest metal discovery (100% default, could be set at 50% for the big crystal of 1% to aim at the lowest required number of ship per expedition)
+2) Targeted cargo capacity, will ask OGi to set the number of cargo as to be able to bring back a share of your biggest metal discovery (100% default, could be set at 50% for the big crystal or 1% to aim at the lowest required number of ship per expedition)
 3) [Rotation](#rotation-for-expedition) setting, number of expedition per solar system to launch when the [Rotation switch](#expedition-selector) is enable.
 
 ![Advanced settings](https://github.com/ogame-infinity/web-extension/assets/6142277/06592405-f73b-44fb-8a37-708abdc9747c)
@@ -41,4 +41,7 @@ OGi will jump to the next planet or moon of your list in another solar system an
 You can use your own fleet with the paid feature "Officers - Commander".
 
 When the [Standard fleet switch](#expedition-selector) is enable and you've set a standard fleet as the expedition template, OGi will try to use it, or it'll fallback to the internal "best fleet" if  some of the required ship are missing.
+
+Careful with this feature, as you can use sub-optimal composition and bypass OGi minimal *fleet value*.
+
 ![Standard fleet for expedition](https://github.com/ogame-infinity/web-extension/assets/6142277/481ed4d6-65c3-4304-b03e-30abda2bd78f)
