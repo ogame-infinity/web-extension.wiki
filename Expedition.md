@@ -1,29 +1,40 @@
+## Expedition introduction
+
+Infinity add a quick launch button for expedition on "Fleet 1" page, allowing you with a single click or the [`e` Shortkeys](https://github.com/ogame-infinity/web-extension/wiki/Shortkeys) to set as target your current X:XXX:16 position, selecting the required ships for your settings, taking into account your bonus, class, and Life Forms.
+
+We try by design to maximize the loot you can have with expedition, a pathfinder will always be added if available (or the best military ship to unlock them), the required amount of cargo for the big metal discovery, the minimal *fleet value* ("PE") to unlock the full loot table, and the best military ship you have to unlock the most ship type in fleet discovery.
+
+![image](https://github.com/ogame-infinity/web-extension/assets/6142277/03fa5f9f-df23-47e2-8944-4fa7a89bd81b)
 
 
 ## Expedition selector 
 
-The pop-up provide various setting : 
+The pop-up provide various setting: 
 
 1) Combat ship selector (to use if `4.` is enable)
 2) Cargo ship selector (Small or Large Cargo)
 3) Add Espionage Probe switch
 4) Add Combat ship switch
-5) [Rotation](#) switch
+5) [Rotation](#rotation-for-expedition) switch
 6) [Standard fleet](#standard-fleet-for-expedition) switch
 
 ![Expedition selector ](https://github.com/ogame-infinity/web-extension/assets/6142277/e6d4015d-5ec4-4e22-82fe-1ca80539c9da)
 
 ## Advanced settings 
-[WIP]
-1) [WIP]
-2) [WIP]
-3) [WIP]
+
+You can customize even further the default behaviour of OGi:
+1) Chose the default duration of your expedition (should probably be keep at 1 hour as "late" event is strongly liked on this)
+2) Targeted cargo capacity, will ask OGi to set the number of cargo as to be able to bring back a share of your biggest metal discovery (100% default, could be set at 50% for the big crystal of 1% to aim at the lowest required number of ship per expedition)
+3) [Rotation](#rotation-for-expedition) setting, number of expedition per solar system to launch when the [Rotation switch](#expedition-selector) is enable.
 
 ![Advanced settings](https://github.com/ogame-infinity/web-extension/assets/6142277/06592405-f73b-44fb-8a37-708abdc9747c)
 
 
 ## Rotation for expedition 
-[wip]
+
+OGi will jump to the next planet or moon of your list in another solar system and send the next number of expedition from here: a `1` for rotation on a 6 expeditions slots / 6 planets (in different solar system), mean you'll have 1 expedition per planet.
+
+[WIP]
 
 ## Standard fleet for expedition 
 
