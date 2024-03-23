@@ -22,10 +22,10 @@ The pop-up provide various setting:
 
 ## Advanced settings 
 
-You can customize even further the default behaviour of OGi:
+You can customize even further the default behaviour with [OGi settings](#):
 1) Chose the default duration of your expedition (should probably be keep at 1 hour as "late" event is strongly liked on this)
 2) Targeted cargo capacity, will ask OGi to set the number of cargo as to be able to bring back a share of your biggest metal discovery (100% default, could be set at 50% for the big crystal or 1% to aim at the lowest required number of ship per expedition)
-3) [Rotation](#rotation-for-expedition) setting, number of expedition per solar system to launch when the [Rotation switch](#expedition-selector) is enable.
+3) [Rotation](#rotation-for-expedition) setting set the number of expedition per solar system to launch when the [Rotation switch](#expedition-selector) is enable.
 
 ![Advanced settings](https://github.com/ogame-infinity/web-extension/assets/6142277/06592405-f73b-44fb-8a37-708abdc9747c)
 
