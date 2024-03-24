@@ -1,6 +1,6 @@
 ## Introduction
 
-Infinity add a quick launch button for expedition on "Fleet 1" page, allowing you with a single click or the [`e` Shortkeys](https://github.com/ogame-infinity/web-extension/wiki/Shortkeys) to set as target your current X:XXX:16 position, selecting the required ships for your settings, taking into account your bonus, class, Life Forms, and points of the current top 1 player of your universe (may have up to 24h delay).
+Infinity add a quick launch button for expedition on [`Fleet 1` page](#), allowing you with a single click or the [`e` Shortkeys](https://github.com/ogame-infinity/web-extension/wiki/Shortkeys) to set as target your current X:XXX:16 position, selecting the required ships for your settings, taking into account your bonus, class, Life Forms, and points of the current top 1 player of your universe (may have up to 24h delay).
 
 We try by design to maximize the loot you can have with expedition, a pathfinder will always be added if available (or the best military ship to unlock them), the required amount of cargo for the big metal discovery, the minimal *fleet value* ("PE") to unlock the full loot table, and the best military ship you have to unlock the most ship type for fleet discovery.
 
@@ -11,7 +11,7 @@ We try by design to maximize the loot you can have with expedition, a pathfinder
 
 The pop-up provide various setting: 
 
-1) Combat ship selector (to use if `4.` is enable)
+1) Combat ship selector (to use if `4) Add Combat ship switch` is enable)
 2) Cargo ship selector (Small or Large Cargo)
 3) Add Espionage Probe switch
 4) Add Combat ship switch
