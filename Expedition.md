@@ -32,7 +32,7 @@ You can customize even further the default behaviour with [OGi settings](#):
 
 ## Rotation for expedition 
 
-Rotation feature allow you to send a fixed number of expedition from multiple planet/moon, as a way to prevent the dry-out of the p16 that will happen if you send too much expedition to the same solar system.
+Rotation feature allow you to send a [fixed number of expedition](#advanced-settings) from multiple planet/moon, as a way to prevent the dry-out of the p16 that will happen if you send too much expedition to the same solar system.
 
 When the [Rotation switch](#expedition-selector) is enable, OGi will jump to the next planet or moon of your list (in another solar system) and send the next set number of expedition from here: for a number of `1` in rotation, on a 6 expeditions slots / 6 planets (in different solar system), you'll have 1 expedition per planet.
 
