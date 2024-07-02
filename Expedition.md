@@ -32,7 +32,7 @@ You can customize even further the default behaviour with [OGi settings](#):
 
 ## Rotation for expedition 
 
-Rotation feature allow you to send a [fixed number of expedition](#advanced-settings) from multiple planet/moon, as a way to prevent the dry-out of the p16 that will happen if you send too much expedition to the same solar system.
+Rotation feature allow you to send a [fixed number of expedition](#advanced-settings) from multiple planet/moon, as a way to prevent [the dry-out of the p16](#depletion-indicator) that will happen if you send too much expedition to the same solar system.
 
 When the [Rotation switch](#expedition-selector) is enable, OGi will jump to the next planet or moon of your list (in another solar system) and send the next set number of expedition from here: for a number of `1` in rotation, on a 6 expeditions slots / 6 planets (in different solar system), you'll have 1 expedition per planet.
 
@@ -41,6 +41,12 @@ This mean you'll have to provide enough cargo on each position, and be aware of 
 Here is how a rotation of 2 on a 14 slots account look like: 
 
 ![Rotation for expedition](https://github.com/ogame-infinity/web-extension/assets/6142277/9568d2a6-2f57-4573-a622-c9a70efa145e)
+
+## Depletion indicator
+
+Position 16 of solar system have 4 threshold of depletion level, with a max value and a fixed refilling rate. We provide an easy colour coding for you to know if your p16 is still good to use or not:  
+
+![image](https://github.com/ogame-infinity/web-extension/assets/6142277/369102b7-d45c-4f70-9ce8-3e7ccb5604a0)
 
 
 ## Standard fleet for expedition 
