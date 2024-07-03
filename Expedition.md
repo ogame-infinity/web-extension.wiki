@@ -44,7 +44,9 @@ Here is how a rotation of 2 on a 14 slots account look like:
 
 ## Depletion indicator
 
-Position 16 of solar system have 4 threshold of depletion level, with a max value and a fixed refilling rate. We provide an easy colour coding for you to know if your p16 is still good to use or not:  
+Position 16 of solar system have a "depletion" value, with a max and a fixed refilling rate. This enable the game to split the quality and/or (we don't know) quantity of loot table in 4 levels, with the "full" part providing the best rentability for you.
+
+To help you quickly determine the status of your P16, we provide a simple colour coding system:
 
 ![image](https://github.com/ogame-infinity/web-extension/assets/6142277/369102b7-d45c-4f70-9ce8-3e7ccb5604a0)
 
