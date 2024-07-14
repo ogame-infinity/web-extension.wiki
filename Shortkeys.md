@@ -2,7 +2,8 @@
 OGame Infinity provides several global and page-specific shortcuts to enhance your gaming efficiency. Below is a quick summary of all the available shortcuts.
 
 **For Mac user**
-The cmd ⌘ key should be used instead of the ctrl one in the following shortcuts.
+
+_The cmd ⌘ key should be used instead of the ctrl one in the following shortcuts._
 
 # Globals Shortcuts
 
