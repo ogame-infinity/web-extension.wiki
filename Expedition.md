@@ -44,7 +44,7 @@ Here is how a rotation of 2 on a 14 slots account look like:
 
 ## Size indicator
 
-Expedition may have 3 size, you can identify each by their colouy:
+Expedition may have 3 size, you can identify each by their colour:
 
 ![image](https://github.com/user-attachments/assets/75abc59d-a4de-4518-8762-531371d84c99)
 
