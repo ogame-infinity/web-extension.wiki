@@ -42,6 +42,13 @@ Here is how a rotation of 2 on a 14 slots account look like:
 
 ![Rotation for expedition](https://github.com/ogame-infinity/web-extension/assets/6142277/9568d2a6-2f57-4573-a622-c9a70efa145e)
 
+## Size indicator
+
+Expedition may have 3 size, you can identify each by their colouy:
+
+![image](https://github.com/user-attachments/assets/75abc59d-a4de-4518-8762-531371d84c99)
+
+
 ## Depletion indicator
 
 Position 16 of solar system have a "depletion" value, with a max and a fixed refilling rate. This enable the game to split the quality and/or (we don't know) quantity of loot table in 4 levels, with the "full" part providing the best rentability for you.
