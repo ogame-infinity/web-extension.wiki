@@ -44,9 +44,9 @@ Here is how a rotation of 2 on a 14 slots account look like:
 
 ## Size indicator
 
-Expedition may have 3 size, you can identify each by their colour:
+Expedition may come in 3 size, and you can identify each by their colour:
 
-![image](https://github.com/user-attachments/assets/75abc59d-a4de-4518-8762-531371d84c99)
+![Size indicator](https://github.com/user-attachments/assets/75abc59d-a4de-4518-8762-531371d84c99)
 
 
 ## Depletion indicator
@@ -55,7 +55,8 @@ Position 16 of solar system have a "depletion" value, with a max and a fixed ref
 
 To help you quickly determine the status of your P16, we provide a simple colour coding system:
 
-![image](https://github.com/ogame-infinity/web-extension/assets/6142277/369102b7-d45c-4f70-9ce8-3e7ccb5604a0)
+![Depletion indicator](https://github.com/user-attachments/assets/a724881b-b4f5-4a26-b011-fa6b4faf6c93)
+
 
 
 ## Standard fleet for expedition 
