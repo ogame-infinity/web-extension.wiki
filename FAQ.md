@@ -1,10 +1,10 @@
 # FAQ
 
 
-## To reset the red/green planet for all player (removing old position)
+## Reset the red/green planet for all player (removing old position)
 ![image](https://github.com/user-attachments/assets/66a4ec4f-a31b-40c9-8e30-5be32cecfcbb)
 
-## To remove the LEFT list of target (all)
+## Remove the LEFT list of target (all)
 ![image](https://github.com/user-attachments/assets/27f14e65-ef8f-4b10-9f75-9277669cb891)
 
 ## Colour around planet in list
