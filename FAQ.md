@@ -1,7 +1,7 @@
 # FAQ
 
 
-## Reset the red/green planet for all player (removing old position)
+## Reset the red/green planet for all player (removing new/old position)
 ![image](https://github.com/user-attachments/assets/66a4ec4f-a31b-40c9-8e30-5be32cecfcbb)
 
 ## Remove the LEFT list of target (all)
