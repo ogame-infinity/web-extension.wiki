@@ -6,6 +6,10 @@ Infinity provide you servals ways to move resources around your account.
 
 ## Collect feature
 
+Collect feature, allow you to centralize ressource on a single own target (bunker / flying bank) 
+far right button allow you to set the position of this target
+<img width="1285" height="509" alt="image" src="https://github.com/user-attachments/assets/2f5ea6fd-b0f3-4141-bb99-980cc784ae0a" />
+
 ## Quick transfer 
 
 ## Improved Fleet 1
