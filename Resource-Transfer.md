@@ -12,6 +12,10 @@ far right button allow you to set the position of this target
 
 ## Quick transfer 
 
+<img width="837" height="448" alt="image" src="https://github.com/user-attachments/assets/d6f7fe82-b061-4051-b601-a4c610148c3d" />
+
+From a position, click on the round picture of another moon or planet, Infinity will select all resources and enough of your preferred cargo for a shipping to this position.
+
 ## Improved Fleet 1
 
 ## Settings
